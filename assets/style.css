@@ -1,0 +1,176 @@
+/* Zokrates – zokratesgg.de. Keine externen Ressourcen: Schrift lokal, keine Cookies, kein Tracking. */
+@font-face {
+  font-family: "Oswald";
+  src: url("/assets/fonts/Oswald-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --schwarz: #000000;
+  --nacht: #00071a;
+  --blau: #4da4dd;
+  --banner: #19aeea;
+  --marmor: #ece9e2;
+  --bart: #cfc9be;
+  --grau: #8b93a3;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--schwarz); }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--marmor);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background:
+    radial-gradient(ellipse at 50% -10%, rgba(25, 174, 234, 0.22), transparent 60%),
+    linear-gradient(180deg, var(--nacht) 0%, var(--schwarz) 70%);
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+a { color: var(--banner); }
+a:hover { color: var(--marmor); }
+
+h1, h2, .marke {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.15;
+}
+
+/* Startseite */
+.start {
+  width: 100%;
+  max-width: 480px;
+  padding: 56px 22px 28px;
+  text-align: center;
+  flex: 1;
+}
+
+.bild {
+  width: 148px;
+  height: 148px;
+  border-radius: 50%;
+  border: 3px solid var(--blau);
+  box-shadow: 0 0 40px rgba(25, 174, 234, 0.35);
+  display: block;
+  margin: 0 auto 22px;
+}
+
+.start h1 {
+  font-size: 46px;
+  margin: 0 0 28px;
+  color: var(--marmor);
+}
+
+.unterzeile {
+  margin: -14px 0 28px;
+  font-size: 18px;
+  color: var(--bart);
+}
+
+.links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  border-radius: 14px;
+  text-decoration: none;
+  color: var(--marmor);
+  background: rgba(0, 7, 26, 0.78);
+  border: 2px solid rgba(77, 164, 221, 0.55);
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.links a:hover,
+.links a:focus-visible {
+  border-color: var(--banner);
+  background: rgba(25, 174, 234, 0.12);
+}
+
+.links .marke { font-size: 20px; }
+.links .handle { color: var(--blau); font-size: 15px; }
+
+.serie {
+  margin-top: 30px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: rgba(236, 233, 226, 0.05);
+  text-align: left;
+}
+
+.serie h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+  color: var(--banner);
+}
+
+.serie p { margin: 0; color: var(--bart); font-size: 15px; }
+
+/* Unterseiten */
+.kopf {
+  width: 100%;
+  max-width: 760px;
+  padding: 26px 22px 0;
+}
+
+.kopf a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--marmor);
+}
+
+.kopf img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 2px solid var(--blau);
+}
+
+.kopf .marke { font-size: 22px; }
+
+.text {
+  width: 100%;
+  max-width: 760px;
+  padding: 10px 22px 30px;
+  flex: 1;
+}
+
+.text h1 { font-size: clamp(26px, 7.4vw, 36px); margin: 28px 0 18px; overflow-wrap: anywhere; hyphens: auto; }
+.text h2 { font-size: 20px; margin: 30px 0 8px; color: var(--banner); }
+.text p, .text li { color: var(--bart); }
+.text strong { color: var(--marmor); font-weight: 600; }
+.text ul { padding-left: 20px; }
+.stand { color: var(--grau); font-size: 15px; }
+
+/* Fuß */
+.fuss {
+  width: 100%;
+  max-width: 760px;
+  padding: 20px 22px 34px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--grau);
+}
+
+.fuss nav { margin-bottom: 8px; }
+.fuss nav a { color: var(--bart); margin: 0 10px; }
+.fuss p { margin: 0; }
